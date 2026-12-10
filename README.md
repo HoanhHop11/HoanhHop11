@@ -1,6 +1,6 @@
 ![HoanhHop11 · Real-time systems and product engineering. Two waveforms trace the turns of a conversation.](./assets/conversation.png)
 
-## Chào bạn, mình là HoanhHop11.
+## Chào bạn 👋
 
 Hai người nói khác ngôn ngữ đang gọi video. Một người vừa dứt câu, người kia vẫn chờ bản dịch. **Làm sao để cuộc trò chuyện giữ được nhịp?** Đó là câu hỏi mình theo đuổi với JB Calling.
 
